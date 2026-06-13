@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>입대지옥 (Enlistment Inferno) - 최고의 주말 초대장</title>
+
+    <!-- Fonts: Cinzel for premium logo/titles, Noto Serif KR & Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Noto+Serif+KR:wght@500;700;900&family=Outfit:wght@300;400;600;800&family=Pretendard:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS style sheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Background Fire Overlay & Atmosphere -->
+    <div class="fire-bg-ambient"></div>
+    <div class="stars-bg"></div>
+
+    <!-- Top Progress Bar indicator -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Music Status and Sound control -->
+    <div class="sound-control-badge" id="soundControl" onclick="toggleBgm()">
+        <span class="sound-icon-wrapper">
+            <svg class="sound-icon active" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" class="sound-waves"></path>
+            </svg>
+            <svg class="sound-icon muted hidden" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <line x1="23" y1="9" x2="17" y2="15"></line>
+                <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+        </span>
+        <span class="sound-text">PARADISE SOUND ON</span>
+    </div>
+
+    <!-- Slides Container -->
+    <main class="slides-container" id="slidesContainer">
+
+        <!-- SLIDE 1: Title (Cinematic Trailer Intro) -->
+        <section class="slide active-slide" id="slide1" data-index="0">
+            <div class="slide-content title-slide-layout">
+                <div class="inferno-logo-badge">NETFLIX ORIGINAL CONCEPT</div>
+                <h1 class="main-title">
+                    <span class="title-sub">형진이의 마지막 탈출</span>
+                    <span class="title-main">입대지옥</span>
+                    <span class="title-eng">ENLISTMENT INFERNO</span>
+                </h1>
+
+                <p class="teaser-text">
+                    "군 입대 D-30, 형진이의 마지막 자유를 구원할 여신들을 모십니다."
+                    <br>
+                    <span class="highlight-orange">2박 3일간의 천국도행 럭셔리 특권 피치</span>
+                </p>
+
+                <div class="interactive-intro-btn" onclick="startCinematicPresentation()">
+                    <span class="btn-glow-effect"></span>
+                    <span class="btn-text">초대장 열기 (ENTER)</span>
+                </div>
+
+                <div class="scroll-helper">
+                    <span>아래로 스크롤하거나 방향키를 누르세요</span>
+                    <svg class="arrow-down-icon" viewBox="0 0 24 24" width="24" height="24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: 3대 안심 특권 (Three Guarantees) -->
+        <section class="slide" id="slide2" data-index="1">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h2 class="slide-title">여성 참가자를 위한 <span class="highlight-orange">3대 안심 보장</span></h2>
+                    <p class="slide-subtitle">불편하고 어색한 여행은 가라. 완벽하게 준비된 퀸의 주말!</p>
+                </div>
+
+                <div class="guarantees-grid">
+                    <!-- Card 1 -->
+                    <div class="glass-card guarantee-card">
+                        <div class="card-icon-container">
+                            <svg viewBox="0 0 24 24" width="36" height="36" stroke="#ff5e3a" stroke-width="1.5"
+                                fill="none">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">1. 100% 무노동 보장</h3>
+                        <p class="card-desc">
+                            요리, 고기 굽기, 설거지, 짐 나르기, 장보기, 쓰레기 분리수거까지! <strong>5명의 남성 머슴단</strong>이 완벽히 전담합니다. 손가락 하나 움직이지
+                            마세요.
+                        </p>
+                        <span class="card-badge bg-red">LADIES NO WORK</span>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="glass-card guarantee-card">
+                        <div class="card-icon-container">
+                            <svg viewBox="0 0 24 24" width="36" height="36" stroke="#d4af37" stroke-width="1.5"
+                                fill="none">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">2. 최고급 객실 배정 (천국도)</h3>
+                        <p class="card-desc">
+                            펜션에서 가장 쾌적하고 조용하며 화장실이 딸린 <strong>최고급 침대방/스파방</strong>은 전적으로 여성 참가자 전용입니다. 남성들은 거실(지옥도)에서
+                            취침합니다.
+                        </p>
+                        <span class="card-badge bg-gold">ROYAL BEDROOM</span>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="glass-card guarantee-card">
+                        <div class="card-icon-container">
+                            <svg viewBox="0 0 24 24" width="36" height="36" stroke="#00c7be" stroke-width="1.5"
+                                fill="none">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">3. 검증된 안전 가이드</h3>
+                        <p class="card-desc">
+                            이미 수년간 돈독한 <strong>신뢰를 형성한 MC 커플 1쌍이 동행</strong>합니다. 전체적인 흐름 제어, 건전하고 안전한 가이딩, 유쾌한 중재를 완벽하게
+                            담당합니다.
+                        </p>
+                        <span class="card-badge bg-blue">100% SECURE MC</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: 지옥도 vs 천국도 시스템 (Rules) -->
+        <section class="slide" id="slide3" data-index="2">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h2 class="slide-title">지옥도 vs 천국도 <span class="highlight-orange">컨셉 시스템</span></h2>
+                    <p class="slide-subtitle">여성 참가자가 중심이 되는 유쾌하고 낭만적인 현실 예능 룰</p>
+                </div>
+
+                <div class="concept-system-wrapper">
+                    <!-- Hell Island -->
+                    <div class="glass-card system-box hell-system">
+                        <div class="system-header red-glow">
+                            <span class="system-tag text-red">지옥도 (Hell Island)</span>
+                            <h3>남성 5인의 생존 서바이벌</h3>
+                        </div>
+                        <ul class="system-list">
+                            <li>
+                                <span class="bullet">🔥</span>
+                                <span class="text"><strong>야외 숯불 그릴 조리</strong>: 땀 흘리며 고기 굽기 및 서빙 전담</span>
+                            </li>
+                            <li>
+                                <span class="bullet">🔥</span>
+                                <span class="text"><strong>무한 서포트 의무</strong>: 칵테일 제조, 음료 조달, 설거지 즉시 완료</span>
+                            </li>
+                            <li>
+                                <span class="bullet">🔥</span>
+                                <span class="text"><strong>거실 야전 취침</strong>: 편한 방을 모두 양보하고 단체 거실 생활</span>
+                            </li>
+                            <li>
+                                <span class="bullet">🔥</span>
+                                <span class="text"><strong>머슴 게임 참가</strong>: 참호 격투/팔씨름 등으로 천국도 서빙 기회 획득</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Versus middle circle -->
+                    <div class="vs-badge">VS</div>
+
+                    <!-- Paradise Island -->
+                    <div class="glass-card system-box paradise-system">
+                        <div class="system-header gold-glow">
+                            <span class="system-tag text-gold">천국도 (Paradise Island)</span>
+                            <h3>여성 참가자 & MC 커플의 특권</h3>
+                        </div>
+                        <ul class="system-list">
+                            <li>
+                                <span class="bullet">👑</span>
+                                <span class="text"><strong>여유로운 에어컨 룸</strong>: 더운 날씨 속 최고의 쾌적함 누리기</span>
+                            </li>
+                            <li>
+                                <span class="bullet">👑</span>
+                                <span class="text"><strong>VVIP 테이블 바베큐</strong>: 남성들이 대접하는 최고의 고기 시식</span>
+                            </li>
+                            <li>
+                                <span class="bullet">👑</span>
+                                <span class="text"><strong>절대적인 면제권</strong>: 아침 준비 및 뒤처리 등 가사 노동 100% 면제</span>
+                            </li>
+                            <li>
+                                <span class="bullet">👑</span>
+                                <span class="text"><strong>비밀 호감도 선택</strong>: 가장 헌신적이었던 남성에게 천국도 데이트권 부여</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: 준비된 머슴단 라인업 (Male Profiles) -->
+        <section class="slide" id="slide4" data-index="3">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h2 class="slide-title">당신을 모실 <span class="highlight-orange">준비된 머슴단 라인업</span></h2>
+                    <p class="slide-subtitle">개성 만점, 각자의 주특기로 이번 여행을 위해 헌신할 남성 5인방</p>
+                </div>
+
+                <div class="profiles-carousel-container">
+                    <div class="profiles-grid" id="profilesGrid">
+                        <!-- Profile 1: 형진 -->
+                        <div class="profile-card active-card" data-profile="0">
+                            <div class="profile-avatar main-char">
+                                <div class="avatar-fallback">👤</div>
+                                <span class="avatar-tag bg-red">1등 바텐더</span>
+                            </div>
+                            <h3 class="profile-name">김종호 <span class="profile-role">"멋쟁이"</span></h3>
+                            <p class="profile-one-liner">"입대 전 마지막 한 줌의 자유... 묵묵히 모든 돌쇠질을 다하겠습니다."</p>
+                            <div class="profile-stats">
+                                <div class="stat-row">
+                                    <span>절박함(Despair)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-red" style="width: 100%"></div>
+                                    </div>
+                                    <span class="stat-value">100%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>노동력(Labor)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-orange" style="width: 95%"></div>
+                                    </div>
+                                    <span class="stat-value">95%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>순종성(Obedience)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar" style="width: 99%"></div>
+                                    </div>
+                                    <span class="stat-value">99%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile 2: 머슴 A (Chef) -->
+                        <div class="profile-card" data-profile="1">
+                            <div class="profile-avatar">
+                                <div class="avatar-fallback">🍳</div>
+                                <span class="avatar-tag bg-orange">요리 마스터</span>
+                            </div>
+                            <h3 class="profile-name">윤준서 <span class="profile-role">"요섹남"</span></h3>
+                            <p class="profile-one-liner">"미디엄 웰던? 마늘 버터 랍스터 시어링? 원하시는 요리 즉석 대령합니다."</p>
+                            <div class="profile-stats">
+                                <div class="stat-row">
+                                    <span>요리 스킬</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-orange" style="width: 99%"></div>
+                                    </div>
+                                    <span class="stat-value">99%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>서빙 매너</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-orange" style="width: 90%"></div>
+                                    </div>
+                                    <span class="stat-value">90%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>설거지 스피드</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar" style="width: 95%"></div>
+                                    </div>
+                                    <span class="stat-value">200%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile 3: 머슴 B (Driver & Heavy Lifter) -->
+                        <div class="profile-card" data-profile="2">
+                            <div class="profile-avatar">
+                                <div class="avatar-fallback">🚙</div>
+                                <span class="avatar-tag bg-blue">강철 체력</span>
+                            </div>
+                            <h3 class="profile-name">김은섭 <span class="profile-role">"인간 리무진"</span></h3>
+                            <p class="profile-one-liner">"안전하고 편안한 이동, 무거운 짐을 가볍게 옮기는 괴력의 캐리어 마스터."</p>
+                            <div class="profile-stats">
+                                <div class="stat-row">
+                                    <span>운전 안정성(Safety)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-blue" style="width: 95%"></div>
+                                    </div>
+                                    <span class="stat-value">95%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>근력(Stamina)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-blue" style="width: 98%"></div>
+                                    </div>
+                                    <span class="stat-value">98%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>길 찾기(Navigation)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar" style="width: 90%"></div>
+                                    </div>
+                                    <span class="stat-value">90%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile 4: 머슴 C (Mood Maker / Mixologist) -->
+                        <div class="profile-card" data-profile="3">
+                            <div class="profile-avatar">
+                                <div class="avatar-fallback">🍹</div>
+                                <span class="avatar-tag bg-gold">고든램지 100%</span>
+                            </div>
+                            <h3 class="profile-name">김우석 <span class="profile-role">"해외파 요리사"</span></h3>
+                            <p class="profile-one-liner">"불멍에 어울리는 수제 칵테일과 끊이지 않는 유쾌한 대화를 책임집니다."</p>
+                            <div class="profile-stats">
+                                <div class="stat-row">
+                                    <span>칵테일 제조(Drinks)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-gold" style="width: 95%"></div>
+                                    </div>
+                                    <span class="stat-value">95%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>토크 텐션(Humor)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-gold" style="width: 92%"></div>
+                                    </div>
+                                    <span class="stat-value">92%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>센스(Manners)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar" style="width: 95%"></div>
+                                    </div>
+                                    <span class="stat-value">95%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile 5: 머슴 D (Clean & Reactive) -->
+                        <div class="profile-card" data-profile="4">
+                            <div class="profile-avatar">
+                                <div class="avatar-fallback">🧹</div>
+                                <span class="avatar-tag bg-green">리액션 & 청결</span>
+                            </div>
+                            <h3 class="profile-name">박용호 <span class="profile-role">"깔끔 요정"</span></h3>
+                            <p class="profile-one-liner">"지나간 자리에 쓰레기 한 톨 남기지 않는 스피드한 뒤처리와 최고의 리액션."</p>
+                            <div class="profile-stats">
+                                <div class="stat-row">
+                                    <span>청결도(Cleanliness)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-green" style="width: 99%"></div>
+                                    </div>
+                                    <span class="stat-value">99%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>공감 능력(Reaction)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar bg-green" style="width: 96%"></div>
+                                    </div>
+                                    <span class="stat-value">96%</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span>재빠름(Speed)</span>
+                                    <div class="stat-bar-container">
+                                        <div class="stat-bar" style="width: 90%"></div>
+                                    </div>
+                                    <span class="stat-value">90%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel navigation indicators -->
+                    <div class="carousel-dots" id="carouselDots">
+                        <span class="dot active" onclick="jumpToProfile(0)"></span>
+                        <span class="dot" onclick="jumpToProfile(1)"></span>
+                        <span class="dot" onclick="jumpToProfile(2)"></span>
+                        <span class="dot" onclick="jumpToProfile(3)"></span>
+                        <span class="dot" onclick="jumpToProfile(4)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: 2박 3일 럭셔리 일정표 (Itinerary) -->
+        <section class="slide" id="slide5" data-index="4">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <h2 class="slide-title">2박 3일 <span class="highlight-orange">환상의 일정표</span></h2>
+                    <p class="slide-subtitle">지루할 틈 없는 럭셔리 대접 코스와 재미 보장 게임 라인업</p>
+                </div>
+
+                <div class="itinerary-tabs">
+                    <button class="tab-btn active-tab" onclick="switchDay(1)">DAY 1: 환영의 밤</button>
+                    <button class="tab-btn" onclick="switchDay(2)">DAY 2: 천국의 힐링</button>
+                    <button class="tab-btn" onclick="switchDay(3)">DAY 3: 석별의 약속</button>
+                </div>
+
+                <div class="itinerary-details glass-card">
+                    <!-- Day 1 Content -->
+                    <div class="day-content active-day" id="dayContent1">
+                        <div class="timeline-item">
+                            <span class="time-tag">14:00 - 15:00</span>
+                            <div class="timeline-body">
+                                <h4>천국도 펜션 입성 및 웰컴티</h4>
+                                <p>여성 참가자분들의 입소식. 짐은 머슴들이 완벽히 객실로 이동. 에어컨 풀가동 대기.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">17:00 - 19:30</span>
+                            <div class="timeline-body">
+                                <h4>VVIP 숯불 바베큐 축제 <span class="badge-mini-gold">HIGHLIGHT</span></h4>
+                                <p>민우 셰프가 굽는 최고급 안심, 태영이가 준비한 특별 해산물 모듬을 앉아서 바로 시식.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">20:30 - 23:00</span>
+                            <div class="timeline-body">
+                                <h4>감성 모닥불 & 칵테일 바 오픈</h4>
+                                <p>현우가 흔드는 불멍 어울림 시그니처 칵테일(무알콜 옵션 완비). 가벼운 진실게임 및 대화.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 Content -->
+                    <div class="day-content" id="dayContent2">
+                        <div class="timeline-item">
+                            <span class="time-tag">10:00 - 11:30</span>
+                            <div class="timeline-body">
+                                <h4>Paradise 늦잠 & 드립 커피 서비스</h4>
+                                <p>점호 없음! 푹 주무신 뒤, 깨어나자마자 머슴들이 조심스레 서빙하는 드립 커피와 모닝 크로플.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">13:00 - 16:30</span>
+                            <div class="timeline-body">
+                                <h4>인스타 오션뷰 카페 투어 & 힐링 워크</h4>
+                                <p>가장 예쁘고 평점 높은 로컬 핫플 카페 방문. 태영이의 리무진 드라이브 서비스.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">18:00 - 21:00</span>
+                            <div class="timeline-body">
+                                <h4>지옥의 요리 대결 & 천국 테이블 디너</h4>
+                                <p>남성 단체들이 2개 팀으로 나뉘어 야심차게 준비한 야식/안주를 여성 판정단에게 심사받는 배틀 쇼!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 Content -->
+                    <div class="day-content" id="dayContent3">
+                        <div class="timeline-item">
+                            <span class="time-tag">11:00 - 12:30</span>
+                            <div class="timeline-body">
+                                <h4>천국도 체크아웃 & 전원 뒷정리</h4>
+                                <p>여성 참가자분들은 준비하고 대기하시면 끝. 방 청소, 분리수거, 쓰레기 배출은 머슴단이 일괄 완수.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">13:00 - 14:30</span>
+                            <div class="timeline-body">
+                                <h4>최고의 맛집 송별 오찬</h4>
+                                <p>그 지역에서 가장 맛있는 시그니처 한식/양식 맛집에서 여행을 든든하게 마무리.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time-tag">16:00 ~</span>
+                            <div class="timeline-body">
+                                <h4>집 앞까지 완벽 에스코트</h4>
+                                <p>피로감 없는 귀가를 위해, 각 참가자분들의 문 앞까지 편안하게 태워드리는 귀가 케어 드라이브.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: RSVP (Persuasive Pitch & Invite) -->
+        <section class="slide" id="slide6" data-index="5">
+            <div class="slide-content rsvp-slide-layout">
+                <div class="glass-card rsvp-card">
+                    <div class="rsvp-header">
+                        <span class="neon-pill">VIP INVITATION</span>
+                        <h2>입대지옥 초대장을 <br><span class="highlight-orange">수락하시겠습니까?</span></h2>
+                        <p class="rsvp-sub">
+                            여성 참가자 여러분을 위한 완벽하게 안전하고 대접받는 럭셔리 주말.
+                            <br>형진이의 청춘 마지막 페이지를 함께 장식해 주세요.
+                        </p>
+                    </div>
+
+                    <!-- Action buttons -->
+                    <div class="rsvp-actions-wrapper">
+                        <!-- Accept button -->
+                        <button class="accept-btn" onclick="acceptInvitation(event)">
+                            <span class="btn-ripple"></span>
+                            <span class="btn-text-content">👑 초대 수락하기 (Join the Paradise)</span>
+                        </button>
+
+                        <!-- Reject button (will jump away/be interactive) -->
+                        <button class="reject-btn" id="rejectBtn" onmouseover="dodgeRejectButton()"
+                            onclick="dodgeRejectButton()">
+                            거절하기 (Reject)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide Navigation controls (Floating) -->
+    <div class="floating-nav-controls">
+        <button class="nav-arrow nav-prev disabled" id="navPrev" onclick="moveSlide(-1)">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <div class="nav-slide-indicator"><span id="currentSlideNum">1</span> / 6</div>
+        <button class="nav-arrow" id="navNext" onclick="moveSlide(1)">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Quick Dots navigation side bar -->
+    <nav class="side-dots-nav" id="sideDotsNav">
+        <span class="side-dot active" onclick="goToSlide(0)" title="입대지옥 오프닝"></span>
+        <span class="side-dot" onclick="goToSlide(1)" title="3대 안심 보장"></span>
+        <span class="side-dot" onclick="goToSlide(2)" title="지옥도 vs 천국도"></span>
+        <span class="side-dot" onclick="goToSlide(3)" title="머슴단 프로필"></span>
+        <span class="side-dot" onclick="goToSlide(4)" title="럭셔리 일정표"></span>
+        <span class="side-dot" onclick="goToSlide(5)" title="초대장 수락"></span>
+    </nav>
+
+    <!-- RSVP Success Celebration Modal -->
+    <div class="success-overlay hidden" id="successOverlay">
+        <div class="glass-card success-modal">
+            <div class="success-icon-badge">👑</div>
+            <h3 class="success-title">웰컴 투 천국도!</h3>
+            <p class="success-text">
+                초대 수락을 진심으로 축하드립니다.
+                <br>손끝 하나 까딱하지 않고 최고의 VIP 대접을 받으실 준비를 해주세요!
+            </p>
+            <div class="success-details-box">
+                <p>📍 <strong>담당 가이드</strong>: MC 커플 1쌍</p>
+                <p>🍖 <strong>주요 스펙</strong>: 남성 5인 24시간 풀가동 대기</p>
+                <p>💬 <strong>다음 단계</strong>: 천국도 단톡방 입장을 완료해 주세요.</p>
+            </div>
+
+            <!-- KakaoTalk Yellow CTA Button -->
+            <a href="https://open.kakao.com/o/your_link_here" target="_blank" class="kakao-join-btn" id="kakaoJoinBtn">
+                <span class="kakao-icon">💬</span>
+                <span class="kakao-btn-text">천국도 단톡방 즉시 입장하기</span>
+            </a>
+
+            <button class="close-success-btn" onclick="closeSuccessOverlay()">프레젠테이션 다시 보기</button>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas overlay -->
+    <canvas class="confetti-canvas hidden" id="confettiCanvas"></canvas>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
